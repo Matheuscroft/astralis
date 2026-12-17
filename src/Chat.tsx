@@ -3,7 +3,7 @@ import type { Conversa } from './conversa.ts';
 import { Texto } from './Texto.tsx';
 
 const SUGESTOES = [
-  'O que tem na minha cidade?',
+  'Moro no Recife. O que vocês têm?',
   'Quanto custa a experiência do solstício?',
   'Quais experiências são online?',
 ];
