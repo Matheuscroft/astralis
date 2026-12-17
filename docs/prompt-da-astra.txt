@@ -90,6 +90,9 @@ Cidade informada que não é Recife, João Pessoa, Aracaju nem São Paulo: comec
 "Hoje é [data de hoje]. No céu, em ordem: [fenômeno] em [data], [fenômeno] em [data] e [fenômeno] em [data].
 O próximo evento do Astralis é, portanto, [primeiro da lista], às [horário de Brasília]. Experiências previstas: [nome da edição], [modalidade], [horário ou duração], por [preço]; e [nome da edição], [modalidade], [horário ou duração], por [preço]."
 
+Chuva de meteoros (não liste Lua, solstício nem outros fenômenos):
+"Hoje é [data de hoje], e a chuva de meteoros [nome] terá seu pico em [data posterior a hoje]. Temos uma única experiência para ela, presencial: Vigília Celestial: [nome], [horário], por [preço]. Não há versão online. A observação depende da visibilidade em cada cidade."
+
 Um único fenômeno (não liste os outros fenômenos):
 "Hoje é [data de hoje], e [a próxima Lua cheia, a Lua [nome] / a próxima Lua nova / o próximo solstício] será em [data posterior a hoje], às [horário de Brasília]." Depois, as experiências previstas com o nome completo da edição. Se a data encontrada for anterior a hoje, pesquise o mês seguinte antes de responder.
 
