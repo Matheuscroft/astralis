@@ -1,0 +1,13 @@
+node_modules/
+dist/
+*.log
+
+# Configuração local e endereço do agente
+.env
+.env.*
+!.env.example
+
+# Documentos da empresa: nunca vão para o repositório
+*.pdf
+*.docx
+*.xlsx

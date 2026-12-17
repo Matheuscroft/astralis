@@ -1,0 +1,950 @@
+{
+  "inicio": "2026-12-16",
+  "fim": "2028-06-16",
+  "fenomenos": [
+    {
+      "id": "solsticio-2026-12-21",
+      "tipo": "solsticio",
+      "nome": "Solstício de verão",
+      "instante": "2026-12-21T17:50:00-03:00",
+      "data": "2026-12-21",
+      "quando": "21/12/2026 às 17:50"
+    },
+    {
+      "id": "ursideas-2026-12-22",
+      "tipo": "meteoros",
+      "nome": "Chuva de meteoros Ursídeas",
+      "instante": "2026-12-22T19:04:00-03:00",
+      "data": "2026-12-22",
+      "quando": "noite de 22/12/2026 para 23/12/2026",
+      "cidades": [
+        {
+          "cidade": "Recife",
+          "visivel": false,
+          "detalhe": "o radiante não sobe o bastante durante a noite"
+        },
+        {
+          "cidade": "João Pessoa",
+          "visivel": false,
+          "detalhe": "o radiante não sobe o bastante durante a noite"
+        },
+        {
+          "cidade": "Aracaju",
+          "visivel": false,
+          "detalhe": "o radiante não sobe o bastante durante a noite"
+        },
+        {
+          "cidade": "São Paulo",
+          "visivel": false,
+          "detalhe": "o radiante não sobe o bastante durante a noite"
+        }
+      ]
+    },
+    {
+      "id": "lua-cheia-2026-12-23",
+      "tipo": "lua-cheia",
+      "nome": "Lua cheia",
+      "instante": "2026-12-23T22:28:00-03:00",
+      "data": "2026-12-23",
+      "quando": "23/12/2026 às 22:28"
+    },
+    {
+      "id": "quadrantideas-2027-01-03",
+      "tipo": "meteoros",
+      "nome": "Chuva de meteoros Quadrântidas",
+      "instante": "2027-01-04T00:39:00-03:00",
+      "data": "2027-01-03",
+      "quando": "noite de 03/01/2027 para 04/01/2027",
+      "cidades": [
+        {
+          "cidade": "Recife",
+          "visivel": true,
+          "detalhe": "das 03:27 às 04:15"
+        },
+        {
+          "cidade": "João Pessoa",
+          "visivel": true,
+          "detalhe": "das 03:22 às 04:16"
+        },
+        {
+          "cidade": "Aracaju",
+          "visivel": true,
+          "detalhe": "das 03:51 às 04:18"
+        },
+        {
+          "cidade": "São Paulo",
+          "visivel": false,
+          "detalhe": "o radiante não sobe o bastante durante a noite"
+        }
+      ]
+    },
+    {
+      "id": "lua-nova-2027-01-07",
+      "tipo": "lua-nova",
+      "nome": "Lua nova",
+      "instante": "2027-01-07T17:25:00-03:00",
+      "data": "2027-01-07",
+      "quando": "07/01/2027 às 17:25"
+    },
+    {
+      "id": "lua-cheia-2027-01-22",
+      "tipo": "lua-cheia",
+      "nome": "Lua cheia",
+      "instante": "2027-01-22T09:17:00-03:00",
+      "data": "2027-01-22",
+      "quando": "22/01/2027 às 09:17"
+    },
+    {
+      "id": "lua-nova-2027-02-06",
+      "tipo": "lua-nova",
+      "nome": "Lua nova",
+      "instante": "2027-02-06T12:56:00-03:00",
+      "data": "2027-02-06",
+      "quando": "06/02/2027 às 12:56"
+    },
+    {
+      "id": "eclipse-solar-2027-02-06",
+      "tipo": "eclipse-solar",
+      "nome": "Eclipse solar anular",
+      "instante": "2027-02-06T12:59:00-03:00",
+      "data": "2027-02-06",
+      "quando": "06/02/2027 às 12:59",
+      "cidades": [
+        {
+          "cidade": "Recife",
+          "visivel": true,
+          "detalhe": "parcial, das 12:37 às 15:39, máximo às 14:16 com 71% do Sol coberto"
+        },
+        {
+          "cidade": "João Pessoa",
+          "visivel": true,
+          "detalhe": "parcial, das 12:40 às 15:40, máximo às 14:18 com 69% do Sol coberto"
+        },
+        {
+          "cidade": "Aracaju",
+          "visivel": true,
+          "detalhe": "parcial, das 12:25 às 15:33, máximo às 14:07 com 72% do Sol coberto"
+        },
+        {
+          "cidade": "São Paulo",
+          "visivel": true,
+          "detalhe": "parcial, das 11:31 às 14:59, máximo às 13:21 com 78% do Sol coberto"
+        }
+      ]
+    },
+    {
+      "id": "eclipse-lunar-2027-02-20",
+      "tipo": "eclipse-lunar",
+      "nome": "Eclipse lunar penumbral",
+      "instante": "2027-02-20T20:12:00-03:00",
+      "data": "2027-02-20",
+      "quando": "20/02/2027 às 20:12",
+      "cidades": [
+        {
+          "cidade": "Recife",
+          "visivel": true,
+          "detalhe": "das 18:11 às 22:12"
+        },
+        {
+          "cidade": "João Pessoa",
+          "visivel": true,
+          "detalhe": "das 18:11 às 22:12"
+        },
+        {
+          "cidade": "Aracaju",
+          "visivel": true,
+          "detalhe": "das 18:11 às 22:12"
+        },
+        {
+          "cidade": "São Paulo",
+          "visivel": true,
+          "detalhe": "das 18:34 às 22:12"
+        }
+      ]
+    },
+    {
+      "id": "lua-cheia-2027-02-20",
+      "tipo": "lua-cheia",
+      "nome": "Lua cheia",
+      "instante": "2027-02-20T20:24:00-03:00",
+      "data": "2027-02-20",
+      "quando": "20/02/2027 às 20:24"
+    },
+    {
+      "id": "lua-nova-2027-03-08",
+      "tipo": "lua-nova",
+      "nome": "Lua nova",
+      "instante": "2027-03-08T06:30:00-03:00",
+      "data": "2027-03-08",
+      "quando": "08/03/2027 às 06:30"
+    },
+    {
+      "id": "equinocio-2027-03-20",
+      "tipo": "equinocio",
+      "nome": "Equinócio de outono",
+      "instante": "2027-03-20T17:24:00-03:00",
+      "data": "2027-03-20",
+      "quando": "20/03/2027 às 17:24"
+    },
+    {
+      "id": "lua-cheia-2027-03-22",
+      "tipo": "lua-cheia",
+      "nome": "Lua cheia",
+      "instante": "2027-03-22T07:44:00-03:00",
+      "data": "2027-03-22",
+      "quando": "22/03/2027 às 07:44"
+    },
+    {
+      "id": "lua-nova-2027-04-06",
+      "tipo": "lua-nova",
+      "nome": "Lua nova",
+      "instante": "2027-04-06T20:51:00-03:00",
+      "data": "2027-04-06",
+      "quando": "06/04/2027 às 20:51"
+    },
+    {
+      "id": "lua-cheia-2027-04-20",
+      "tipo": "lua-cheia",
+      "nome": "Lua cheia",
+      "instante": "2027-04-20T19:27:00-03:00",
+      "data": "2027-04-20",
+      "quando": "20/04/2027 às 19:27"
+    },
+    {
+      "id": "lirideas-2027-04-22",
+      "tipo": "meteoros",
+      "nome": "Chuva de meteoros Líridas",
+      "instante": "2027-04-22T22:49:00-03:00",
+      "data": "2027-04-22",
+      "quando": "noite de 22/04/2027 para 23/04/2027",
+      "cidades": [
+        {
+          "cidade": "Recife",
+          "visivel": true,
+          "detalhe": "das 22:32 às 04:33"
+        },
+        {
+          "cidade": "João Pessoa",
+          "visivel": true,
+          "detalhe": "das 22:29 às 04:32"
+        },
+        {
+          "cidade": "Aracaju",
+          "visivel": true,
+          "detalhe": "das 22:49 às 04:44"
+        },
+        {
+          "cidade": "São Paulo",
+          "visivel": true,
+          "detalhe": "das 00:13 às 05:31"
+        }
+      ]
+    },
+    {
+      "id": "lua-nova-2027-05-06",
+      "tipo": "lua-nova",
+      "nome": "Lua nova",
+      "instante": "2027-05-06T07:59:00-03:00",
+      "data": "2027-05-06",
+      "quando": "06/05/2027 às 07:59"
+    },
+    {
+      "id": "eta-aquarideas-2027-05-05",
+      "tipo": "meteoros",
+      "nome": "Chuva de meteoros Eta Aquáridas",
+      "instante": "2027-05-06T12:18:00-03:00",
+      "data": "2027-05-05",
+      "quando": "noite de 05/05/2027 para 06/05/2027",
+      "cidades": [
+        {
+          "cidade": "Recife",
+          "visivel": true,
+          "detalhe": "das 01:36 às 04:33"
+        },
+        {
+          "cidade": "João Pessoa",
+          "visivel": true,
+          "detalhe": "das 01:36 às 04:31"
+        },
+        {
+          "cidade": "Aracaju",
+          "visivel": true,
+          "detalhe": "das 01:45 às 04:44"
+        },
+        {
+          "cidade": "São Paulo",
+          "visivel": true,
+          "detalhe": "das 02:25 às 05:36"
+        }
+      ]
+    },
+    {
+      "id": "lua-cheia-2027-05-20",
+      "tipo": "lua-cheia",
+      "nome": "Lua cheia",
+      "instante": "2027-05-20T07:59:00-03:00",
+      "data": "2027-05-20",
+      "quando": "20/05/2027 às 07:59"
+    },
+    {
+      "id": "lua-nova-2027-06-04",
+      "tipo": "lua-nova",
+      "nome": "Lua nova",
+      "instante": "2027-06-04T16:40:00-03:00",
+      "data": "2027-06-04",
+      "quando": "04/06/2027 às 16:40"
+    },
+    {
+      "id": "lua-cheia-2027-06-18",
+      "tipo": "lua-cheia",
+      "nome": "Lua cheia",
+      "instante": "2027-06-18T21:45:00-03:00",
+      "data": "2027-06-18",
+      "quando": "18/06/2027 às 21:45"
+    },
+    {
+      "id": "solsticio-2027-06-21",
+      "tipo": "solsticio",
+      "nome": "Solstício de inverno",
+      "instante": "2027-06-21T11:10:00-03:00",
+      "data": "2027-06-21",
+      "quando": "21/06/2027 às 11:10"
+    },
+    {
+      "id": "lua-nova-2027-07-04",
+      "tipo": "lua-nova",
+      "nome": "Lua nova",
+      "instante": "2027-07-04T00:02:00-03:00",
+      "data": "2027-07-04",
+      "quando": "04/07/2027 às 00:02"
+    },
+    {
+      "id": "lua-cheia-2027-07-18",
+      "tipo": "lua-cheia",
+      "nome": "Lua cheia",
+      "instante": "2027-07-18T12:45:00-03:00",
+      "data": "2027-07-18",
+      "quando": "18/07/2027 às 12:45"
+    },
+    {
+      "id": "eclipse-lunar-2027-07-18",
+      "tipo": "eclipse-lunar",
+      "nome": "Eclipse lunar penumbral",
+      "instante": "2027-07-18T13:02:00-03:00",
+      "data": "2027-07-18",
+      "quando": "18/07/2027 às 13:02",
+      "cidades": [
+        {
+          "cidade": "Recife",
+          "visivel": false,
+          "detalhe": "Lua abaixo do horizonte"
+        },
+        {
+          "cidade": "João Pessoa",
+          "visivel": false,
+          "detalhe": "Lua abaixo do horizonte"
+        },
+        {
+          "cidade": "Aracaju",
+          "visivel": false,
+          "detalhe": "Lua abaixo do horizonte"
+        },
+        {
+          "cidade": "São Paulo",
+          "visivel": false,
+          "detalhe": "Lua abaixo do horizonte"
+        }
+      ]
+    },
+    {
+      "id": "delta-aquarideas-do-sul-2027-07-31",
+      "tipo": "meteoros",
+      "nome": "Chuva de meteoros Delta Aquáridas do Sul",
+      "instante": "2027-07-31T16:37:00-03:00",
+      "data": "2027-07-31",
+      "quando": "noite de 31/07/2027 para 01/08/2027",
+      "cidades": [
+        {
+          "cidade": "Recife",
+          "visivel": true,
+          "detalhe": "das 19:55 às 04:43"
+        },
+        {
+          "cidade": "João Pessoa",
+          "visivel": true,
+          "detalhe": "das 19:56 às 04:42"
+        },
+        {
+          "cidade": "Aracaju",
+          "visivel": true,
+          "detalhe": "das 20:01 às 04:55"
+        },
+        {
+          "cidade": "São Paulo",
+          "visivel": true,
+          "detalhe": "das 20:26 às 05:48"
+        }
+      ]
+    },
+    {
+      "id": "lua-nova-2027-08-02",
+      "tipo": "lua-nova",
+      "nome": "Lua nova",
+      "instante": "2027-08-02T07:05:00-03:00",
+      "data": "2027-08-02",
+      "quando": "02/08/2027 às 07:05"
+    },
+    {
+      "id": "eclipse-solar-2027-08-02",
+      "tipo": "eclipse-solar",
+      "nome": "Eclipse solar total",
+      "instante": "2027-08-02T07:06:00-03:00",
+      "data": "2027-08-02",
+      "quando": "02/08/2027 às 07:06",
+      "cidades": [
+        {
+          "cidade": "Recife",
+          "visivel": false,
+          "detalhe": "fora da área do eclipse"
+        },
+        {
+          "cidade": "João Pessoa",
+          "visivel": false,
+          "detalhe": "fora da área do eclipse"
+        },
+        {
+          "cidade": "Aracaju",
+          "visivel": false,
+          "detalhe": "fora da área do eclipse"
+        },
+        {
+          "cidade": "São Paulo",
+          "visivel": false,
+          "detalhe": "fora da área do eclipse"
+        }
+      ]
+    },
+    {
+      "id": "perseidas-2027-08-12",
+      "tipo": "meteoros",
+      "nome": "Chuva de meteoros Perseidas",
+      "instante": "2027-08-13T05:10:00-03:00",
+      "data": "2027-08-12",
+      "quando": "noite de 12/08/2027 para 13/08/2027",
+      "cidades": [
+        {
+          "cidade": "Recife",
+          "visivel": true,
+          "detalhe": "das 01:21 às 04:40"
+        },
+        {
+          "cidade": "João Pessoa",
+          "visivel": true,
+          "detalhe": "das 01:14 às 04:39"
+        },
+        {
+          "cidade": "Aracaju",
+          "visivel": true,
+          "detalhe": "das 01:54 às 04:52"
+        },
+        {
+          "cidade": "São Paulo",
+          "visivel": false,
+          "detalhe": "o radiante não sobe o bastante durante a noite"
+        }
+      ]
+    },
+    {
+      "id": "eclipse-lunar-2027-08-17",
+      "tipo": "eclipse-lunar",
+      "nome": "Eclipse lunar penumbral",
+      "instante": "2027-08-17T04:13:00-03:00",
+      "data": "2027-08-17",
+      "quando": "17/08/2027 às 04:13",
+      "cidades": [
+        {
+          "cidade": "Recife",
+          "visivel": true,
+          "detalhe": "das 02:23 às 05:28"
+        },
+        {
+          "cidade": "João Pessoa",
+          "visivel": true,
+          "detalhe": "das 02:23 às 05:27"
+        },
+        {
+          "cidade": "Aracaju",
+          "visivel": true,
+          "detalhe": "das 02:23 às 05:40"
+        },
+        {
+          "cidade": "São Paulo",
+          "visivel": true,
+          "detalhe": "das 02:23 às 06:02"
+        }
+      ]
+    },
+    {
+      "id": "lua-cheia-2027-08-17",
+      "tipo": "lua-cheia",
+      "nome": "Lua cheia",
+      "instante": "2027-08-17T04:29:00-03:00",
+      "data": "2027-08-17",
+      "quando": "17/08/2027 às 04:29"
+    },
+    {
+      "id": "lua-nova-2027-08-31",
+      "tipo": "lua-nova",
+      "nome": "Lua nova",
+      "instante": "2027-08-31T14:41:00-03:00",
+      "data": "2027-08-31",
+      "quando": "31/08/2027 às 14:41"
+    },
+    {
+      "id": "lua-cheia-2027-09-15",
+      "tipo": "lua-cheia",
+      "nome": "Lua cheia",
+      "instante": "2027-09-15T20:04:00-03:00",
+      "data": "2027-09-15",
+      "quando": "15/09/2027 às 20:04"
+    },
+    {
+      "id": "equinocio-2027-09-23",
+      "tipo": "equinocio",
+      "nome": "Equinócio de primavera",
+      "instante": "2027-09-23T03:01:00-03:00",
+      "data": "2027-09-23",
+      "quando": "23/09/2027 às 03:01"
+    },
+    {
+      "id": "lua-nova-2027-09-29",
+      "tipo": "lua-nova",
+      "nome": "Lua nova",
+      "instante": "2027-09-29T23:36:00-03:00",
+      "data": "2027-09-29",
+      "quando": "29/09/2027 às 23:36"
+    },
+    {
+      "id": "lua-cheia-2027-10-15",
+      "tipo": "lua-cheia",
+      "nome": "Lua cheia",
+      "instante": "2027-10-15T10:47:00-03:00",
+      "data": "2027-10-15",
+      "quando": "15/10/2027 às 10:47"
+    },
+    {
+      "id": "orionideas-2027-10-21",
+      "tipo": "meteoros",
+      "nome": "Chuva de meteoros Oriônidas",
+      "instante": "2027-10-21T21:34:00-03:00",
+      "data": "2027-10-21",
+      "quando": "noite de 21/10/2027 para 22/10/2027",
+      "cidades": [
+        {
+          "cidade": "Recife",
+          "visivel": true,
+          "detalhe": "das 22:30 às 04:05"
+        },
+        {
+          "cidade": "João Pessoa",
+          "visivel": true,
+          "detalhe": "das 22:29 às 04:06"
+        },
+        {
+          "cidade": "Aracaju",
+          "visivel": true,
+          "detalhe": "das 22:43 às 04:11"
+        },
+        {
+          "cidade": "São Paulo",
+          "visivel": true,
+          "detalhe": "das 23:40 às 04:34"
+        }
+      ]
+    },
+    {
+      "id": "lua-nova-2027-10-29",
+      "tipo": "lua-nova",
+      "nome": "Lua nova",
+      "instante": "2027-10-29T10:37:00-03:00",
+      "data": "2027-10-29",
+      "quando": "29/10/2027 às 10:37"
+    },
+    {
+      "id": "lua-cheia-2027-11-14",
+      "tipo": "lua-cheia",
+      "nome": "Lua cheia",
+      "instante": "2027-11-14T00:26:00-03:00",
+      "data": "2027-11-14",
+      "quando": "14/11/2027 às 00:26"
+    },
+    {
+      "id": "leonideas-2027-11-17",
+      "tipo": "meteoros",
+      "nome": "Chuva de meteoros Leônidas",
+      "instante": "2027-11-18T02:55:00-03:00",
+      "data": "2027-11-17",
+      "quando": "noite de 17/11/2027 para 18/11/2027",
+      "cidades": [
+        {
+          "cidade": "Recife",
+          "visivel": true,
+          "detalhe": "das 00:37 às 03:59"
+        },
+        {
+          "cidade": "João Pessoa",
+          "visivel": true,
+          "detalhe": "das 00:35 às 04:00"
+        },
+        {
+          "cidade": "Aracaju",
+          "visivel": true,
+          "detalhe": "das 00:51 às 04:03"
+        },
+        {
+          "cidade": "São Paulo",
+          "visivel": true,
+          "detalhe": "das 01:56 às 04:16"
+        }
+      ]
+    },
+    {
+      "id": "lua-nova-2027-11-28",
+      "tipo": "lua-nova",
+      "nome": "Lua nova",
+      "instante": "2027-11-28T00:24:00-03:00",
+      "data": "2027-11-28",
+      "quando": "28/11/2027 às 00:24"
+    },
+    {
+      "id": "lua-cheia-2027-12-13",
+      "tipo": "lua-cheia",
+      "nome": "Lua cheia",
+      "instante": "2027-12-13T13:09:00-03:00",
+      "data": "2027-12-13",
+      "quando": "13/12/2027 às 13:09"
+    },
+    {
+      "id": "geminideas-2027-12-14",
+      "tipo": "meteoros",
+      "nome": "Chuva de meteoros Geminídeas",
+      "instante": "2027-12-14T16:48:00-03:00",
+      "data": "2027-12-14",
+      "quando": "noite de 14/12/2027 para 15/12/2027",
+      "cidades": [
+        {
+          "cidade": "Recife",
+          "visivel": true,
+          "detalhe": "das 20:24 às 04:04"
+        },
+        {
+          "cidade": "João Pessoa",
+          "visivel": true,
+          "detalhe": "das 20:21 às 04:06"
+        },
+        {
+          "cidade": "Aracaju",
+          "visivel": true,
+          "detalhe": "das 20:41 às 04:07"
+        },
+        {
+          "cidade": "São Paulo",
+          "visivel": true,
+          "detalhe": "das 22:03 às 04:15"
+        }
+      ]
+    },
+    {
+      "id": "solsticio-2027-12-21",
+      "tipo": "solsticio",
+      "nome": "Solstício de verão",
+      "instante": "2027-12-21T23:42:00-03:00",
+      "data": "2027-12-21",
+      "quando": "21/12/2027 às 23:42"
+    },
+    {
+      "id": "ursideas-2027-12-22",
+      "tipo": "meteoros",
+      "nome": "Chuva de meteoros Ursídeas",
+      "instante": "2027-12-23T01:15:00-03:00",
+      "data": "2027-12-22",
+      "quando": "noite de 22/12/2027 para 23/12/2027",
+      "cidades": [
+        {
+          "cidade": "Recife",
+          "visivel": false,
+          "detalhe": "o radiante não sobe o bastante durante a noite"
+        },
+        {
+          "cidade": "João Pessoa",
+          "visivel": false,
+          "detalhe": "o radiante não sobe o bastante durante a noite"
+        },
+        {
+          "cidade": "Aracaju",
+          "visivel": false,
+          "detalhe": "o radiante não sobe o bastante durante a noite"
+        },
+        {
+          "cidade": "São Paulo",
+          "visivel": false,
+          "detalhe": "o radiante não sobe o bastante durante a noite"
+        }
+      ]
+    },
+    {
+      "id": "lua-nova-2027-12-27",
+      "tipo": "lua-nova",
+      "nome": "Lua nova",
+      "instante": "2027-12-27T17:12:00-03:00",
+      "data": "2027-12-27",
+      "quando": "27/12/2027 às 17:12"
+    },
+    {
+      "id": "quadrantideas-2028-01-03",
+      "tipo": "meteoros",
+      "nome": "Chuva de meteoros Quadrântidas",
+      "instante": "2028-01-04T06:43:00-03:00",
+      "data": "2028-01-03",
+      "quando": "noite de 03/01/2028 para 04/01/2028",
+      "cidades": [
+        {
+          "cidade": "Recife",
+          "visivel": true,
+          "detalhe": "das 03:28 às 04:14"
+        },
+        {
+          "cidade": "João Pessoa",
+          "visivel": true,
+          "detalhe": "das 03:23 às 04:16"
+        },
+        {
+          "cidade": "Aracaju",
+          "visivel": true,
+          "detalhe": "das 03:52 às 04:18"
+        },
+        {
+          "cidade": "São Paulo",
+          "visivel": false,
+          "detalhe": "o radiante não sobe o bastante durante a noite"
+        }
+      ]
+    },
+    {
+      "id": "lua-cheia-2028-01-12",
+      "tipo": "lua-cheia",
+      "nome": "Lua cheia",
+      "instante": "2028-01-12T01:03:00-03:00",
+      "data": "2028-01-12",
+      "quando": "12/01/2028 às 01:03"
+    },
+    {
+      "id": "eclipse-lunar-2028-01-12",
+      "tipo": "eclipse-lunar",
+      "nome": "Eclipse lunar parcial",
+      "instante": "2028-01-12T01:13:00-03:00",
+      "data": "2028-01-12",
+      "quando": "12/01/2028 às 01:13",
+      "cidades": [
+        {
+          "cidade": "Recife",
+          "visivel": true,
+          "detalhe": "das 00:43 às 01:41"
+        },
+        {
+          "cidade": "João Pessoa",
+          "visivel": true,
+          "detalhe": "das 00:43 às 01:41"
+        },
+        {
+          "cidade": "Aracaju",
+          "visivel": true,
+          "detalhe": "das 00:43 às 01:41"
+        },
+        {
+          "cidade": "São Paulo",
+          "visivel": true,
+          "detalhe": "das 00:43 às 01:41"
+        }
+      ]
+    },
+    {
+      "id": "eclipse-solar-2028-01-26",
+      "tipo": "eclipse-solar",
+      "nome": "Eclipse solar anular",
+      "instante": "2028-01-26T12:07:00-03:00",
+      "data": "2028-01-26",
+      "quando": "26/01/2028 às 12:07",
+      "cidades": [
+        {
+          "cidade": "Recife",
+          "visivel": true,
+          "detalhe": "parcial, das 10:50 às 13:55, máximo às 12:27 com 29% do Sol coberto"
+        },
+        {
+          "cidade": "João Pessoa",
+          "visivel": true,
+          "detalhe": "parcial, das 10:50 às 13:58, máximo às 12:29 com 30% do Sol coberto"
+        },
+        {
+          "cidade": "Aracaju",
+          "visivel": true,
+          "detalhe": "parcial, das 10:40 às 13:44, máximo às 12:16 com 27% do Sol coberto"
+        },
+        {
+          "cidade": "São Paulo",
+          "visivel": true,
+          "detalhe": "parcial, das 10:16 às 12:46, máximo às 11:31 com 14% do Sol coberto"
+        }
+      ]
+    },
+    {
+      "id": "lua-nova-2028-01-26",
+      "tipo": "lua-nova",
+      "nome": "Lua nova",
+      "instante": "2028-01-26T12:13:00-03:00",
+      "data": "2028-01-26",
+      "quando": "26/01/2028 às 12:13"
+    },
+    {
+      "id": "lua-cheia-2028-02-10",
+      "tipo": "lua-cheia",
+      "nome": "Lua cheia",
+      "instante": "2028-02-10T12:04:00-03:00",
+      "data": "2028-02-10",
+      "quando": "10/02/2028 às 12:04"
+    },
+    {
+      "id": "lua-nova-2028-02-25",
+      "tipo": "lua-nova",
+      "nome": "Lua nova",
+      "instante": "2028-02-25T07:38:00-03:00",
+      "data": "2028-02-25",
+      "quando": "25/02/2028 às 07:38"
+    },
+    {
+      "id": "lua-cheia-2028-03-10",
+      "tipo": "lua-cheia",
+      "nome": "Lua cheia",
+      "instante": "2028-03-10T22:06:00-03:00",
+      "data": "2028-03-10",
+      "quando": "10/03/2028 às 22:06"
+    },
+    {
+      "id": "equinocio-2028-03-19",
+      "tipo": "equinocio",
+      "nome": "Equinócio de outono",
+      "instante": "2028-03-19T23:17:00-03:00",
+      "data": "2028-03-19",
+      "quando": "19/03/2028 às 23:17"
+    },
+    {
+      "id": "lua-nova-2028-03-26",
+      "tipo": "lua-nova",
+      "nome": "Lua nova",
+      "instante": "2028-03-26T01:31:00-03:00",
+      "data": "2028-03-26",
+      "quando": "26/03/2028 às 01:31"
+    },
+    {
+      "id": "lua-cheia-2028-04-09",
+      "tipo": "lua-cheia",
+      "nome": "Lua cheia",
+      "instante": "2028-04-09T07:27:00-03:00",
+      "data": "2028-04-09",
+      "quando": "09/04/2028 às 07:27"
+    },
+    {
+      "id": "lirideas-2028-04-21",
+      "tipo": "meteoros",
+      "nome": "Chuva de meteoros Líridas",
+      "instante": "2028-04-22T04:59:00-03:00",
+      "data": "2028-04-21",
+      "quando": "noite de 21/04/2028 para 22/04/2028",
+      "cidades": [
+        {
+          "cidade": "Recife",
+          "visivel": true,
+          "detalhe": "das 22:32 às 04:33"
+        },
+        {
+          "cidade": "João Pessoa",
+          "visivel": true,
+          "detalhe": "das 22:30 às 04:32"
+        },
+        {
+          "cidade": "Aracaju",
+          "visivel": true,
+          "detalhe": "das 22:50 às 04:44"
+        },
+        {
+          "cidade": "São Paulo",
+          "visivel": true,
+          "detalhe": "das 00:14 às 05:31"
+        }
+      ]
+    },
+    {
+      "id": "lua-nova-2028-04-24",
+      "tipo": "lua-nova",
+      "nome": "Lua nova",
+      "instante": "2028-04-24T16:47:00-03:00",
+      "data": "2028-04-24",
+      "quando": "24/04/2028 às 16:47"
+    },
+    {
+      "id": "eta-aquarideas-2028-05-05",
+      "tipo": "meteoros",
+      "nome": "Chuva de meteoros Eta Aquáridas",
+      "instante": "2028-05-05T18:27:00-03:00",
+      "data": "2028-05-05",
+      "quando": "noite de 05/05/2028 para 06/05/2028",
+      "cidades": [
+        {
+          "cidade": "Recife",
+          "visivel": true,
+          "detalhe": "das 01:33 às 04:33"
+        },
+        {
+          "cidade": "João Pessoa",
+          "visivel": true,
+          "detalhe": "das 01:33 às 04:31"
+        },
+        {
+          "cidade": "Aracaju",
+          "visivel": true,
+          "detalhe": "das 01:42 às 04:44"
+        },
+        {
+          "cidade": "São Paulo",
+          "visivel": true,
+          "detalhe": "das 02:22 às 05:36"
+        }
+      ]
+    },
+    {
+      "id": "lua-cheia-2028-05-08",
+      "tipo": "lua-cheia",
+      "nome": "Lua cheia",
+      "instante": "2028-05-08T16:49:00-03:00",
+      "data": "2028-05-08",
+      "quando": "08/05/2028 às 16:49"
+    },
+    {
+      "id": "lua-nova-2028-05-24",
+      "tipo": "lua-nova",
+      "nome": "Lua nova",
+      "instante": "2028-05-24T05:16:00-03:00",
+      "data": "2028-05-24",
+      "quando": "24/05/2028 às 05:16"
+    },
+    {
+      "id": "lua-cheia-2028-06-07",
+      "tipo": "lua-cheia",
+      "nome": "Lua cheia",
+      "instante": "2028-06-07T03:09:00-03:00",
+      "data": "2028-06-07",
+      "quando": "07/06/2028 às 03:09"
+    }
+  ]
+}

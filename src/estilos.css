@@ -1,0 +1,230 @@
+/*
+ * Os tempos e curvas de movimento e a escala de texto em rem foram copiados do design system do
+ * Conselho Elemental (licença MIT, Copyright (c) 2026 Fabio Rodrigues). As cores são do Astralis.
+ */
+:root {
+  --noite-funda: #071722;
+  --noite: #0f2c3c;
+  --horizonte: #24606a;
+  --luar: #f3e6bd;
+  --nuvem: #b5ccd0;
+  --papel: #f5f9f8;
+  --nevoa: #e1edea;
+  --tinta: #17344a;
+  --tinta-suave: #48626f;
+  --mar: #19696c;
+  --alerta: #96352a;
+
+  --texto-pequeno: 0.875rem;
+  --texto-corpo: 1rem;
+  --texto-guia: 1.125rem;
+  --texto-titulo: 1.375rem;
+  --texto-nome: 2.25rem;
+
+  --toque: 120ms;
+  --revelar: 240ms;
+  --pousar: 420ms;
+  --curva: cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+/* Com movimento reduzido, tudo chega ao estado final de uma vez. */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --toque: 0.01ms;
+    --revelar: 0.01ms;
+    --pousar: 0.01ms;
+  }
+}
+
+* { box-sizing: border-box; margin: 0; }
+html, body, #raiz { height: 100%; }
+body {
+  background: var(--noite-funda);
+  color: var(--papel);
+  font-family: 'Bricolage Grotesque Variable', system-ui, sans-serif;
+  font-size: var(--texto-corpo);
+  line-height: 1.5;
+}
+ul, ol { padding: 0; list-style: none; }
+button, input { font: inherit; color: inherit; }
+button { cursor: pointer; }
+button:disabled { cursor: default; }
+:focus-visible { outline: 3px solid var(--mar); outline-offset: 2px; }
+
+.pagina {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-template: auto auto minmax(0, 1fr) / minmax(0, 1fr);
+  height: 100dvh;
+  min-height: 34rem;
+}
+
+/* Céu */
+.ceu {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  background: linear-gradient(180deg, var(--noite-funda), var(--noite) 55%, var(--horizonte));
+}
+.ceu svg { position: absolute; inset: 0; width: 100%; height: 100%; fill: #dfeceb; }
+.ceu .cruzeiro { inset: 0 0 auto auto; width: 8rem; height: auto; opacity: 0.75; }
+
+/* Topo */
+.topo { display: flex; align-items: center; gap: 0.875rem; padding: 1rem 1rem 0.75rem; }
+.topo h1 { font-size: 1.75rem; font-weight: 650; line-height: 1.05; letter-spacing: -0.02em; }
+.topo p { color: var(--nuvem); font-size: var(--texto-pequeno); }
+.lua { flex: none; width: 3rem; }
+.lua-sombra { fill: #1b4050; }
+.lua-luz { fill: var(--luar); }
+
+/* Próximos eventos */
+.eventos { padding: 0 1rem 0.875rem; }
+.eventos h2 { margin-bottom: 0.5rem; color: var(--nuvem); font-size: var(--texto-pequeno); font-weight: 500; }
+.eventos ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.5rem; }
+.eventos li { display: grid; grid-template-columns: minmax(0, 1fr); }
+.cartao {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  min-height: 3.75rem;
+  padding: 0.5rem 0.625rem;
+  border: 1px solid rgb(223 236 235 / 0.2);
+  border-radius: 0.75rem;
+  background: rgb(7 23 34 / 0.55);
+  text-align: left;
+  transition: background-color var(--toque) var(--curva), border-color var(--toque) var(--curva), transform var(--toque) var(--curva);
+}
+.cartao:hover:not(:disabled) { border-color: var(--luar); background: rgb(7 23 34 / 0.85); }
+.cartao:active:not(:disabled) { transform: scale(0.98); }
+.cartao:focus-visible { outline-color: var(--luar); }
+.cartao span { min-width: 0; hyphens: auto; overflow-wrap: anywhere; }
+.cartao strong { display: block; font-size: var(--texto-pequeno); font-weight: 600; line-height: 1.2; }
+.cartao time { display: block; margin-top: 0.125rem; color: var(--nuvem); font-size: 0.8125rem; line-height: 1.25; }
+.glifo { flex: none; width: 1.5rem; color: var(--luar); }
+
+/* Chat */
+.chat {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  border-radius: 1.25rem 1.25rem 0 0;
+  background: var(--papel);
+  color: var(--tinta);
+}
+.chat-topo { display: flex; align-items: center; gap: 0.625rem; min-height: 3.25rem; padding: 0.5rem 1rem 0; }
+.chat-topo h2 { font-size: var(--texto-guia); font-weight: 650; letter-spacing: -0.01em; }
+.selo { padding: 0.125rem 0.5rem; border-radius: 0.375rem; background: var(--luar); font-size: var(--texto-pequeno); font-weight: 600; }
+.discreto {
+  min-height: 2.75rem;
+  margin: 0 -0.5rem 0 auto;
+  padding: 0 0.5rem;
+  border: 0;
+  background: none;
+  color: var(--mar);
+  font-size: var(--texto-pequeno);
+  font-weight: 600;
+  white-space: nowrap;
+}
+.discreto:hover { text-decoration: underline; text-underline-offset: 0.2em; }
+.aviso { padding: 0 1rem 0.625rem; color: var(--tinta-suave); font-size: var(--texto-pequeno); line-height: 1.35; }
+
+.conversa {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 1rem;
+  border-top: 1px solid var(--nevoa);
+}
+.conversa > * + * { margin-top: 1rem; }
+.conversa > * { animation: chegar var(--revelar) var(--curva); }
+@keyframes chegar { from { opacity: 0; transform: translateY(0.375rem); } }
+
+.abertura > p { max-width: 24ch; font-size: var(--texto-titulo); font-weight: 500; line-height: 1.25; letter-spacing: -0.01em; }
+.abertura ul { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1.25rem; }
+.sugestao {
+  min-height: 2.75rem;
+  padding: 0.5rem 0.875rem;
+  border: 1px solid #a9c6c3;
+  border-radius: 0.75rem;
+  background: none;
+  text-align: left;
+  transition: background-color var(--toque) var(--curva);
+}
+.sugestao:hover { background: var(--nevoa); }
+
+.pergunta {
+  width: fit-content;
+  max-width: min(85%, 34rem);
+  margin-left: auto;
+  padding: 0.5rem 0.875rem;
+  border-radius: 1rem 1rem 0.25rem 1rem;
+  background: var(--tinta);
+  color: var(--papel);
+  overflow-wrap: anywhere;
+}
+.resposta { max-width: 62ch; overflow-wrap: anywhere; }
+.resposta > * + * { margin-top: 0.625rem; }
+.resposta ul, .resposta ol { padding-left: 1.25rem; }
+.resposta ul { list-style: disc; }
+.resposta ol { list-style: decimal; }
+.resposta li + li { margin-top: 0.25rem; }
+.resposta li::marker { color: var(--mar); }
+.resposta strong { font-weight: 650; }
+.resposta a { color: var(--mar); text-underline-offset: 0.2em; }
+
+.espera { display: flex; align-items: center; gap: 0.625rem; color: var(--tinta-suave); }
+.orbita { position: relative; width: 1.25rem; height: 1.25rem; border: 1.5px solid #a9c6c3; border-radius: 50%; animation: orbitar 1.6s linear infinite; }
+.orbita::before { content: ''; position: absolute; top: -0.25rem; left: calc(50% - 0.1875rem); width: 0.375rem; height: 0.375rem; border-radius: 50%; background: var(--mar); }
+@keyframes orbitar { to { transform: rotate(1turn); } }
+@media (prefers-reduced-motion: reduce) { .orbita { animation: none; } }
+
+.erro { max-width: 62ch; padding: 0.75rem 1rem; border: 1px solid currentColor; border-radius: 0.75rem; color: var(--alerta); }
+.erro button { min-height: 2.75rem; margin-top: 0.5rem; padding: 0 0.875rem; border: 0; border-radius: 0.625rem; background: var(--alerta); color: #fff; font-weight: 600; }
+
+.escrever { display: flex; gap: 0.5rem; padding: 0.75rem 1rem max(0.75rem, env(safe-area-inset-bottom)); border-top: 1px solid var(--nevoa); }
+.escrever input { flex: 1; min-width: 0; min-height: 3rem; padding: 0 1rem; border: 1px solid #7f9ca3; border-radius: 0.75rem; background: #fff; }
+.escrever input::placeholder { color: var(--tinta-suave); opacity: 1; }
+.escrever button { min-height: 3rem; padding: 0 1.125rem; border: 0; border-radius: 0.75rem; background: var(--mar); color: #fff; font-weight: 600; transition: background-color var(--toque) var(--curva); }
+.escrever button:hover:not(:disabled) { background: var(--tinta); }
+.escrever button:disabled { background: var(--nevoa); color: var(--tinta-suave); }
+
+/* Computador e projetor: o céu e os eventos à esquerda, a conversa à direita. */
+@media (min-width: 56rem) {
+  .pagina {
+    grid-template: auto minmax(0, 1fr) / minmax(18rem, 24rem) minmax(0, 1fr);
+    gap: 0 2rem;
+    padding: 1.5rem 1.5rem 1.5rem 2.5rem;
+  }
+  .topo { flex-direction: column; align-items: flex-start; gap: 1.25rem; padding: 1rem 0 1.5rem; }
+  .topo h1 { font-size: 3.25rem; }
+  .topo p { margin-top: 0.5rem; font-size: var(--texto-guia); }
+  .lua { width: 5.5rem; }
+  .ceu .cruzeiro { inset: 0.5rem auto auto 11rem; width: 19rem; }
+  .eventos { align-self: end; padding: 0; overflow-y: auto; max-height: 100%; }
+  .eventos h2 { font-size: var(--texto-corpo); }
+  .eventos ul { grid-template-columns: 1fr; }
+  .cartao { gap: 1rem; min-height: 4.25rem; padding: 0.625rem 1rem; }
+  .cartao strong { font-size: var(--texto-guia); }
+  .cartao time { font-size: var(--texto-corpo); }
+  .glifo { width: 2rem; }
+  .chat { grid-area: 1 / 2 / 3 / 3; border-radius: 1.25rem; font-size: var(--texto-guia); }
+  .chat-topo, .aviso, .conversa, .escrever { padding-inline: 1.75rem; }
+  .chat-topo { min-height: 4rem; }
+  .chat-topo h2 { font-size: var(--texto-titulo); }
+  .conversa { padding-block: 1.5rem; }
+  .abertura > p { font-size: 2rem; }
+  .escrever { padding-block: 1rem 1.25rem; }
+}
+
+/* Projetor em Full HD: tudo cresce junto. */
+@media (min-width: 100rem) and (min-height: 56rem) { html { font-size: 137.5%; } }
+
+/* Celulares bem estreitos: o nome do evento precisa caber sem partir. */
+@media (max-width: 22rem) {
+  .cartao { gap: 0.375rem; padding-inline: 0.5rem; }
+  .glifo { width: 1.125rem; }
+}
